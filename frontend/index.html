@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ConnectHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>ConnectHub</h1>
+
+<h2>Sign Up</h2>
+<input type="text" id="signupUser" placeholder="Username">
+<input type="password" id="signupPass" placeholder="Password">
+<button onclick="signup()">Sign Up</button>
+
+<hr>
+
+<h2>Login</h2>
+<input type="text" id="loginUser" placeholder="Username">
+<input type="password" id="loginPass" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<hr>
+
+<h2>Profile</h2>
+<textarea id="profileText" placeholder="About Me"></textarea>
+<br>
+<button onclick="saveProfile()">Save Profile</button>
+
+<hr>
+
+<h2>Create Post</h2>
+<textarea id="postText" placeholder="What's on your mind?"></textarea>
+<br>
+<button onclick="createPost()">Post</button>
+
+<hr>
+
+<h2>Employee Directory</h2>
+<button onclick="loadUsers()">Load Users</button>
+<ul id="usersList"></ul>
+
+<hr>
+
+<h2>Messages</h2>
+<input type="text" id="receiver" placeholder="Recipient">
+<textarea id="messageText" placeholder="Message"></textarea>
+<br>
+<button onclick="sendMessage()">Send Message</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
